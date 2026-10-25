@@ -38,7 +38,7 @@ flowchart LR
 ## Teknik kararlar
 
 - **Algoritma tarayıcıda, Web Worker içinde çalışır.** Planlama yoğun hesap gerektirdiği için hesaplama sırasında arayüz donmuyor.
-- **Limitler istemcide değil, sunucuda uygulanır.** Plan oluşturma ve yapay zekâ kotaları veritabanı tarafında zorlanır, bu yüzden tarayıcıdan aşılamaz.
+- **Limitler sunucuda tutulur.** Ders sınırı ve yapay zekâ kotası veritabanı ile Edge Function tarafında zorlanır; tarayıcıdan aşılamaz. Haftalık plan hakkı da sunucuda sayılır, ancak algoritma tarayıcıda çalıştığı için teknik bir kullanıcı bu sayımı atlayabilir. Bu bilinen ve kabul edilmiş bir sınır; tam çözümü algoritmayı sunucuya taşımak.
 - **"İnsani downgrade".** Abonelik bitince kullanıcının dersleri silinmez. Limit içindeki dersler düzenlenebilir kalır, fazlası salt okunur olur.
 - **Plan günleri gerçek tarihlere bağlı.** Hafta ortasında oluşturulan plan geçmiş günlere değil, önümüzdeki günlere yayılır.
 - **Hata mesajları kullanıcı diliyle.** Limite takılan kullanıcı ham hata yerine yükseltme ekranı görür.
