@@ -8,6 +8,7 @@ Bu projeler ticari veya müşteri projeleri olduğu için kod, veritabanı şema
 |---|---|---|
 | [Ders Çınarı](projects/ders-cinari.md) | Canlı | Genetik algoritmayla haftalık çalışma planı üreten, abonelik modelli web uygulaması |
 | [Gürkan Mobilya](projects/gurkan-mobilya.md) | Canlı | Mobilya firması için proje kataloğu, iletişim formu ve yönetim paneli |
+| [Zirve Sanayi](projects/zirve-sanayi.md) | Geliştiriliyor | Oto servisler için plaka bazlı servis kaydı, bakım takibi ve müşteriye QR/bağlantı ile araç karnesi sunan çok dükkânlı web uygulaması |
 
 Kaynak kodu açık projelerim için [GitHub profilime](https://github.com/yusufgurkan) bakabilirsiniz.
 
